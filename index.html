@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Analog Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- header  -->
+         <header class="topbar">
+            <div class="brand">
+                <div class="brand__name">Snehas Tech</div>
+                <div class="brand__tag">Analog Clock</div>
+            </div>
+            <!-- Digital ReadOut -->
+             <div class="readout" aria-label="Digital time and date">
+                <div class="readout__time" id="digital-time">--;--;--</div>
+                <div class="readout-date" id="digital-date">---</div>
+             </div>
+             <div class="controls">
+                <!-- color themes -->
+                 <div class="theme-switch" aria-label="Color theme">
+                    <button class="theme-btn" data-theme="ocean" type="button">Ocean</button>
+                    <button class="theme-btn" data-theme="sunset" type="button">Sunset</button>
+                    <button class="theme-btn" data-theme="forest" type="button">Forest</button>
+                 </div>
+                 <div class="mode-switch" role="button" tabindex="0">Dark Mode</div>
+             </div>
+         </header>
+         <!-- Clock Face -->
+          <div class="clock">
+            <label style="--i: 1"><span>1</span></label>
+            <label style="--i: 2"><span>2</span></label>
+            <label style="--i: 3"><span>3</span></label>
+            <label style="--i: 4"><span>4</span></label>
+            <label style="--i: 5"><span>5</span></label>
+            <label style="--i: 6"><span>6</span></label>
+            <label style="--i: 7"><span>7</span></label>
+            <label style="--i: 8"><span>8</span></label>
+            <label style="--i: 9"><span>9</span></label>
+            <label style="--i: 10"><span>10</span></label>
+            <label style="--i: 11"><span>11</span></label>
+            <label style="--i: 12"><span>12</span></label>
+            <!-- Hands -->
+             <div class="indicator">
+                <span class="hand hour"></span>
+                <span class="hand minute"></span>
+                <span class="hand second"></span>
+             </div>
+          </div>
+    </div>
+</body>
+
+<script src="script.js"></script>
+</html>
